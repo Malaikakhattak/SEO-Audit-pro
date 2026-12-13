@@ -49,7 +49,7 @@ tests/test_seo.py   Unit tests (pytest)
 docs/REPORT_GUIDE.md  Suggested structure for the semester report
 ```
 
-## Limitations (be upfront about these)
+## Limitations 
 - Static HTML only: pages rendered by JavaScript are not executed.
 - Scores come from rule-based penalties, not from a model trained on search rankings.
 - The ML part is unsupervised (TF-IDF, K-Means, cosine similarity), not a supervised ranking predictor.
